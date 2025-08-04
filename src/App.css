@@ -1,0 +1,25 @@
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.timer {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.timer.green {
+  color: green;
+}
+
+.timer.red {
+  color: red;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
